@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>岳金萍 - 简历</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+SC:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+  <style>
+    :root{
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --primary:#38629c;
+      --muted:#666666;
+      --accent:#e8f0fb;
+      --max-width:980px;
+      --gap:18px;
+    }
+    *{box-sizing:border-box}
+    body{font-family: 'Noto Sans SC', 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#222}
+    .wrap{max-width:var(--max-width); margin:28px auto; padding:28px}
+    .paper{display:grid; grid-template-columns: 320px 1fr; gap:var(--gap);}
+    .card{background:var(--card); border-radius:10px; padding:18px; box-shadow:0 6px 20px rgba(22,40,77,0.06)}
+
+    /* Header */
+    .header{display:flex; align-items:center; gap:16px}
+    .avatar{width:88px; height:88px; border-radius:12px; background:linear-gradient(135deg,var(--primary),#2a4f82); display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700; font-size:26px}
+    .title{flex:1}
+    .name{color:var(--primary); font-size:28px; font-weight:700; margin:0}
+    .sub{color:var(--muted); margin-top:6px; font-size:13px}
+
+    /* Left column */
+    .left .section{margin-bottom:12px}
+    .contact-list{display:flex; flex-direction:column; gap:8px}
+    .contact-item{display:flex; gap:8px; align-items:center; color:var(--muted); font-size:14px}
+    .contact-item i{width:18px; text-align:center; color:var(--primary)}
+    .skill-list{display:flex; flex-wrap:wrap; gap:8px}
+    .skill{background:var(--accent); color:var(--primary); padding:6px 8px; border-radius:6px; font-size:13px}
+
+    /* Right column sections */
+    .section{margin-bottom:18px}
+    .section h3{display:flex; align-items:center; gap:10px; margin:0 0 10px 0; color:var(--primary); font-size:16px}
+    .section h3 i{color:var(--primary); font-size:18px}
+    .item-title{display:flex; justify-content:space-between; align-items:flex-start; gap:12px}
+    .item-title strong{font-size:15px}
+    .muted{color:var(--muted)}
+    .small{font-size:13px}
+    .bullet{margin:8px 0 0 0; padding-left:16px}
+    a{color:var(--primary); text-decoration:none}
+
+    /* Responsive */
+    @media(max-width:880px){
+      .paper{grid-template-columns:1fr}
+      .avatar{width:72px;height:72px}
+    }
+
+    /* Print friendly */
+    @media print{body{background:#fff} .wrap{box-shadow:none} .card{box-shadow:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="paper">
+      <div class="left">
+        <div class="card header">
+          <div class="avatar">岳金</div>
+          <div class="title">
+            <h1 class="name">岳 金 萍</h1>
+            <div class="sub">AI产品经理 · 自动化视频策划 · 用户体验设计师</div>
+            <div class="sub">东华大学·硕士 • 1996.01</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div class="section">
+            <h4 style="margin:0 0 8px 0;color:var(--muted);font-size:13px">联系方式</h4>
+            <div class="contact-list">
+              <div class="contact-item"><i class="fas fa-map-marker-alt"></i><span>杭州</span></div>
+              <div class="contact-item"><i class="fas fa-phone"></i><span>+86 17826857736</span></div>
+              <div class="contact-item"><i class="fas fa-envelope"></i><span>1109735251@qq.com</span></div>
+              <div class="contact-item"><i class="fas fa-link"></i><span>6年产品经验</span></div>
+            </div>
+          </div>
+
+          <div class="section" style="margin-top:12px">
+            <h4 style="margin:0 0 8px 0;color:var(--muted);font-size:13px">技能</h4>
+            <div class="skill-list">
+              <div class="skill">Figma</div>
+              <div class="skill">Sketch</div>
+              <div class="skill">PS / PR / AE</div>
+              <div class="skill">自动化视频 / MGC</div>
+              <div class="skill">交互设计</div>
+              <div class="skill">音视频后期</div>
+              <div class="skill">产品规划</div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <div style="color:var(--muted); font-size:13px; margin-bottom:8px">教育</div>
+          <div style="font-weight:700">东华大学（硕士）</div>
+          <div class="muted small">工业设计工程 · 2018.09 — 2020.07</div>
+          <div style="margin-top:8px;font-weight:700">浙江理工大学（本科）</div>
+          <div class="muted small">工业设计 · 2014.09 — 2018.06</div>
+        </div>
+
+      </div>
+
+      <div class="right">
+        <div class="card">
+
+          <div class="section">
+            <h3><i class="fas fa-briefcase"></i> 工作经历</h3>
+
+            <div class="item">
+              <div class="item-title"><strong>新华智云科技有限公司（新华社+阿里合资）</strong><div class="muted small">2020.07 — 至今 • 杭州</div></div>
+              <div class="small muted">AI产品经理 / 自动化视频策划 / 用户体验设计师</div>
+              <p class="bullet">负责壮游家（文旅全系列 AI 产品）0-1-N 产品设计与迭代，覆盖 AI Citywalk 小程序、AI展馆室内导览、对话数字人、数字人一体机、线下入画与数字人创建平台等；承担需求挖掘、产品规划、交互设计、研发协同、数据复盘与项目交付。</p>
+              <p class="bullet">将大模型引入调研与交付文档流程，提升需求、走查与交付材料的产出效率。</p>
+            </div>
+
+            <div style="margin-top:12px" class="item">
+              <div class="item-title"><strong>自动化视频策划 ｜ 智能生产中台</strong><div class="muted small">2021.01 — 2022.06</div></div>
+              <p class="bullet">负责视频自动化生产策略与框架搭建，推动产品落地。抽象剪辑与设计底层规则，使机器能自动化生产内容，在保证视频标准化的同时保持内容与效果的活性；在业务线项目中沉淀并推动中台能力复用。</p>
+              <ul class="bullet">
+                <li>从 0-1 跑通 MGC 机器自动化生产电视台，形成公司标准产品（延时视频、鸟类集锦、一日集锦），并落地鄱阳湖观鸟节、江西融媒平台、哈尔滨海外传播平台、哈尔滨冰雪季等多个项目。</li>
+                <li>构建视频自动化生产决策树，实现短视频“千人千面”自动生成：将模板元素打碎重组、从脚本层裂变模板，降低设计成本同时保持内容多样性，被文旅与会议业务线广泛复用。</li>
+                <li>定义智能构图与智能曲线变速的美学规则，为算法提供可落地的设计约束，在 MGC 电视台与景区自动化 vlog 中实现，视频满意度提升约 50%。</li>
+                <li>推动文本写视频能力：搭建一键转视频与文本转视频链路，构建大规模素材智能媒资并结合自动/人工打标，运用文本写视频算法自动检索并合成与文本语义相关的视频片段，显著提升解说类与规模化视频的生产效率；部分能力亦复用于金融线。</li>
+              </ul>
+            </div>
+
+            <div style="margin-top:12px" class="item">
+              <div class="item-title"><strong>用户体验设计师 ｜ 媒体业务线</strong><div class="muted small">2020.06 — 2021.01</div></div>
+              <p class="bullet">负责 MAGIC 视频编辑器与智能模板的需求研究与交互设计，推动“用 PPT 做视频”能力产品化；从用户调研出发，构建自动化流程模型并将混剪规则结构化沉淀为文档。</p>
+              <p class="bullet">探索画面识别与“无技巧转场”自动剪辑方法，与算法团队协作实现偏落地的混剪 demo（台词混剪、基于模板遮罩、无模板踩点），验证混剪自动化的可行性并形成可复用方案。</p>
+            </div>
+
+            <div style="margin-top:12px" class="item">
+              <div class="item-title"><strong>腾讯科技有限公司 — 文娱研究员</strong><div class="muted small">2019.10 — 2020.04 • 远程（深圳）</div></div>
+              <p class="bullet">围绕影视、游戏与泛娱乐行业开展商业研究，完成多项行业分析与用户研究成果，被评为优秀信号。</p>
+            </div>
+
+            <div style="margin-top:12px" class="item">
+              <div class="item-title"><strong>杭州忆凌吧喽文化创意有限公司 — 视频剪辑 / 平面设计实习</strong><div class="muted small">2016.07 — 2016.08 • 杭州</div></div>
+              <p class="bullet">负责老板电器暑期夏令营的视频剪辑与画册设计。</p>
+            </div>
+
+            <div style="margin-top:12px" class="item">
+              <div class="item-title"><strong>杭州瑞德工业设计股份有限公司 — 实习生</strong><div class="muted small">2017.06 — 2017.09 • 杭州</div></div>
+              <p class="bullet">协助前期调研、产品规划及方案设计，参与方太油烟机、法狮龙吊顶的造型设计。</p>
+            </div>
+
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-project-diagram"></i> 核心项目经历</h3>
+            <div class="item">
+              <div class="item-title"><strong>壮游家 Citywalk（文旅智能体 Agent）</strong><div class="muted small">2022.06 — 至今</div></div>
+              <p class="bullet"><strong>产品建设：</strong>负责需求分析、版本规划、产品设计与项目交付，支撑西湖、雷峰塔、浙江文学馆等 20+ 城市/景区场景上线。</p>
+              <p class="bullet"><strong>数据结果：</strong>累计用户 50万+、访问量 300万+；讲解故事播放量提升 540%、用户停留时长提升 83%、运营活动带动播放峰值提升 4600%。</p>
+            </div>
+
+            <div style="margin-top:10px" class="item">
+              <div class="item-title"><strong>AI数字人创建平台 & 导览产品矩阵</strong><div class="muted small">2022.06 — 至今</div></div>
+              <p class="bullet">负责 AI 对话数字人在不同设备端的产品规划与交付，线上累计交付 300+，问答轮次 100万+；线下设备交付 200+，入画体验 50万+，单个数字人交付周期由 2 天压缩至 1 小时。</p>
+            </div>
+
+            <div style="margin-top:10px" class="item">
+              <div class="item-title"><strong>AIGC 视频自动化生产中台</strong><div class="muted small">2021.01 — 2022.06</div></div>
+              <p class="bullet">从 0-1 跑通 MGC 机器自动化生产电视台，实现自动化视频生产的标准化与差异化能力，推动智能构图、曲线变速与文本写视频等技术落地，视频自动化满意度提升约 50%。</p>
+            </div>
+
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-user"></i> 个人总结</h3>
+            <p class="bullet"><strong>个人特质：</strong>兼具工业设计底色、内容美学与落地执行能力，擅长将大模型、数字人与自动化视频管线等 AI 能力转化为可交付、可复用、可商业化的产品方案。</p>
+            <p class="bullet"><strong>技能与荣誉：</strong>熟练使用 Figma、Sketch、XD、PS、PR、AE、AU、AI、Rhino、剪映；获东华大学推免奖学金等多项荣誉。</p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-gamepad"></i> 游戏经历</h3>
+            <p class="bullet"><strong>网易系深度玩家：</strong>第五人格（ID：B站丨楼台落镜，游戏时长 3217 小时）；百闻牌、决战平安京、阴阳师、逆水寒等多款游戏体验，并参与相关二创与直播。</p>
+            <p class="bullet"><strong>其他体验：</strong>黑悟空、舞力全开、双人成行、和平精英、王者荣耀等。</p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-lightbulb"></i> 游戏内容 UGC 的思考</h3>
+            <p class="bullet">基于文本、语音、画面、数据与模型等维度可生成多样化 UGC：人物羁绊同人文、高光时刻混剪、角色直拍（MMD）、歌曲 MV、NPC 对话混剪、UGC 与文创联动等。</p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-bullhorn"></i> 自媒体运营</h3>
+            <p class="bullet"><strong>B站 / 微博：</strong>楼台落镜 — 胡歌、影视、动漫混剪（https://space.bilibili.com/13225839）</p>
+            <p class="bullet"><strong>B站 / 抖音：</strong>MGC妙妙屋 — AI 自动化视频测试账号（https://space.bilibili.com/1180839129?spm_id_from=333.337.0.0）</p>
+            <p class="bullet"><strong>小红书：</strong>楼台落镜 — 旅行攻略与日常，40 篇帖子，1.4 万点赞收藏，多篇万+浏览。</p>
+            <p class="bullet"><strong>喜马拉雅：</strong>楼台妙妙屋 — 有声内容，参与近 10 部有声剧配音，累计播放 20 万+</p>
+          </div>
+
+          <div class="section">
+            <h3><i class="fas fa-star"></i> 高播放作品</h3>
+            <p class="bullet"><strong>胡小猫日记：</strong>https://www.bilibili.com/video/BV1Ax411m7D6/（该视频被雅迪电动车用于微博推广）</p>
+            <p class="bullet"><strong>胡歌生贺《一路繁花》：</strong>https://www.bilibili.com/video/BV1ma4y1j7Uo/</p>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
